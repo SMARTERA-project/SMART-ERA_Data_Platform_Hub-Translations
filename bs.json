@@ -214,6 +214,7 @@
         "data_platform_modular_bullet2_text": "Alati koji sarađuju u orkestriranom radnom toku kako bi formirali zvanični SMART ERA cjevovod podataka.",
         "data_platform_modular_bullet3_title": "Samostalna primjena:",
         "data_platform_modular_bullet3_text": "Svaki alat (Idra, Orion, Data Model Mapper, Query Engine) može se samostalno implementirati na eksternim skupovima podataka.",
+        "data_platform_figure_caption": "Slika prikazuje cjelokupni tok podataka SMART ERA Data Platform i interakcije među njenim glavnim funkcionalnim slojevima. Arhitektura integrira heterogene izvore podataka, uključujući portale otvorenih podataka, pružatelje javnih podataka i SMART ERA aplikacije, kroz jedinstven tok rada koji obuhvata prikupljanje, federaciju, harmonizaciju, pohranu i pristup podacima. Kombinovanjem federacije vođene metapodacima, mehanizama semantičke interoperabilnosti i naprednih mogućnosti upita, platforma omogućava dosljedan i interoperabilan pristup distribuiranim skupovima podataka, kako za SMART ERA Dashboard tako i za vanjske aplikacije.",
         "explore_project_link": "Istražite potencijal projekta"
     },
     "pilot_regions": {

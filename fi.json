@@ -214,6 +214,7 @@
         "data_platform_modular_bullet2_text": "Työkalut, jotka toimivat yhdessä orkestroidussa työnkulussa muodostaen virallisen SMART ERA -datasputken.",
         "data_platform_modular_bullet3_title": "Itsenäinen käyttöönotto:",
         "data_platform_modular_bullet3_text": "Jokainen työkalu (Idra, Orion, Data Model Mapper, Query Engine) voidaan ottaa käyttöön itsenäisesti ulkoisissa tietoaineistoissa.",
+        "data_platform_figure_caption": "Kuvassa havainnollistetaan SMART ERA Data Platformin päästä päähän ulottuva tietovirta ja sen keskeisten toiminnallisten kerrosten väliset vuorovaikutukset. Arkkitehtuuri integroi heterogeeniset tietolähteet, kuten avoimen datan portaalit, julkiset tiedontarjoajat ja SMART ERA -sovellukset, yhtenäisen työnkulun kautta, joka kattaa tiedonkeruun, federoinnin, harmonisoinnin, tallennuksen ja käytön. Yhdistämällä metadataohjatun federoinnin, semanttisen yhteentoimivuuden mekanismit ja edistyneet kyselyominaisuudet alusta mahdollistaa johdonmukaisen ja yhteentoimivan pääsyn hajautettuihin tietoaineistoihin sekä SMART ERA -kojelaudalle että ulkoisille sovelluksille.",
         "explore_project_link": "Tutustu hankkeen mahdollisuuksiin"
     },
     "pilot_regions": {

@@ -214,6 +214,7 @@
         "data_platform_modular_bullet2_text": "Des outils coopérant dans un flux de travail orchestré pour former le pipeline de données officiel de SMART ERA.",
         "data_platform_modular_bullet3_title": "Adoption autonome :",
         "data_platform_modular_bullet3_text": "Chaque outil (Idra, Orion, Data Model Mapper, Query Engine) peut être déployé indépendamment sur des jeux de données externes.",
+        "data_platform_figure_caption": "La figure illustre le flux de données de bout en bout de la SMART ERA Data Platform et les interactions entre ses principales couches fonctionnelles. L'architecture intègre des sources de données hétérogènes, notamment des portails Open Data, des fournisseurs de données publiques et des applications SMART ERA, au sein d'un flux de travail unifié couvrant la collecte, la fédération, l'harmonisation, le stockage et l'accès aux données. En combinant une fédération pilotée par les métadonnées, des mécanismes d'interopérabilité sémantique et des capacités d'interrogation avancées, la plateforme permet un accès cohérent et interopérable aux jeux de données distribués, tant pour le tableau de bord SMART ERA que pour les applications externes.",
         "explore_project_link": "Découvrez le potentiel du projet"
     },
     "pilot_regions": {

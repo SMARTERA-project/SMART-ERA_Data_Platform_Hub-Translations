@@ -214,6 +214,7 @@
         "data_platform_modular_bullet2_text": "Įrankiai, bendradarbiaujantys organizuotame darbo sraute, siekiant suformuoti oficialų SMART ERA duomenų konvejerį.",
         "data_platform_modular_bullet3_title": "Savarankiškas naudojimas:",
         "data_platform_modular_bullet3_text": "Kiekvienas įrankis (Idra, Orion, Data Model Mapper, Query Engine) gali būti diegiamas nepriklausomai su išoriniais duomenų rinkiniais.",
+        "data_platform_figure_caption": "Paveikslėlyje pavaizduotas visapusiškas SMART ERA Data Platform duomenų srautas ir pagrindinių funkcinių sluoksnių sąveika. Architektūra integruoja heterogeniškus duomenų šaltinius, įskaitant atvirų duomenų portalus, viešųjų duomenų teikėjus ir SMART ERA programas, per vieningą darbo eigą, apimančią duomenų rinkimą, federaciją, harmonizavimą, saugojimą ir prieigą. Derindama metaduomenimis grįstą federaciją, semantinio sąveikumo mechanizmus ir pažangias užklausų galimybes, platforma užtikrina nuoseklią ir sąveiką palaikančią prieigą prie paskirstytų duomenų rinkinių tiek SMART ERA skydeliui, tiek išorinėms programoms.",
         "explore_project_link": "Sužinokite apie projekto potencialą"
     },
     "pilot_regions": {
